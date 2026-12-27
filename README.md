@@ -15,7 +15,7 @@ A small independent Chrome extension for gentler transitions between tracks on Y
 Chrome Web Store release is planned. No public installer is published yet. The full source and development tests are maintained privately. This public repository contains presentation assets and a static [popup preview](preview/popup.html), not a functional extension.
 
 ## Support
-Buy me a coffee — link coming soon.
+[Buy me a coffee](https://buymeacoffee.com/snyrxm)
 
 ## Privacy and affiliation
 The extension runs on music.youtube.com and uses Chrome storage for preferences. It does not download music or send listening history to a remote service. This is an independent project, not affiliated with YouTube or Google.

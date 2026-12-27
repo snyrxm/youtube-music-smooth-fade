@@ -36,4 +36,6 @@ footer { border-top: 1px solid #292929; padding-top: 12px; color: #777; font-siz
 
 .coffee-button { display:flex; align-items:center; justify-content:center; gap:8px; width:100%; margin:0 0 12px; padding:10px 12px; border:1px solid #ffdd4a44; border-radius:9px; background:#292515; color:#ffdd4a; font:inherit; font-size:12px; font-weight:650; }
 .coffee-button small { color:#b7ab76; margin-left:auto; font-size:10px; font-weight:500; }
-.coffee-button:disabled { cursor:default; opacity:1; }
+.coffee-button { cursor:pointer; text-decoration:none; }
+.coffee-button:hover { background:#352d18; }
+.coffee-button:focus-visible { outline:2px solid #ffdd4a; outline-offset:2px; }
